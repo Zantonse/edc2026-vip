@@ -26,11 +26,16 @@ export function FoodScreen({ onBack }: FoodScreenProps) {
               {SALVAGE_CITY.title}
             </h2>
             <span className="shrink-0 bg-gold/20 border border-gold/40 text-gold text-[9px] font-bold tracking-widest uppercase px-2 py-1 rounded-full">
-              VIP ONLY
+              {SALVAGE_CITY.price}
             </span>
           </div>
           <p className="text-white/40 text-[10px] tracking-widest uppercase mb-2">{SALVAGE_CITY.subtitle}</p>
-          <p className="text-[10px] text-gold/60 font-semibold mb-3">{SALVAGE_CITY.chef}</p>
+          <p className="text-[10px] text-gold/60 font-semibold mb-2">{SALVAGE_CITY.chef}</p>
+          {/* Sold out warning */}
+          <div className="mb-3 bg-amber/[0.12] border border-amber/30 rounded-xl px-3 py-2">
+            <p className="text-[11px] text-amber leading-relaxed">⚠️ {SALVAGE_CITY.availability}</p>
+          </div>
+          <p className="text-white/50 text-[10px] italic mb-3">{SALVAGE_CITY.bookingNote}</p>
           <p className="text-white/70 text-sm leading-relaxed mb-3">{SALVAGE_CITY.description}</p>
           <p className="text-white/50 text-xs italic leading-relaxed mb-4">{SALVAGE_CITY.performance}</p>
 
